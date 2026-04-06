@@ -1,0 +1,31 @@
+# ── Core ──────────────────────────────────────────────────────
+fastapi[standard]
+uvicorn[standard]
+pydantic-settings>=2.0
+python-dotenv>=1.0
+
+# ── ORM / Database ───────────────────────────────────────────
+sqlmodel>=0.0.16
+sqlalchemy[asyncio]>=2.0
+asyncpg>=0.29
+pgvector>=0.2.5
+
+# ── AI / ML ───────────────────────────────────────────────────
+requests>=2.28              # HF Inference API client
+sentence-transformers>=2.2  # local embedding model
+transformers>=4.36          # tokenizer utilities for sentence-transformers
+torch>=2.1                  # required by sentence-transformers
+accelerate>=0.25
+
+# ── Database (REST client — kept for backward compat) ────────
+supabase>=2.0
+
+# ── Networking (geo-resolution) ───────────────────────────────
+httpx>=0.25
+
+# ── Social Media Ingestion ────────────────────────────────────
+praw>=7.7
+tweepy>=4.14
+
+# ── Email (async SMTP — optional) ────────────────────────────
+aiosmtplib>=3.0

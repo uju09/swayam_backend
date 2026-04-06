@@ -1,0 +1,84 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+wheels/
+*.egg-link
+.installed.cfg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env.bak
+ENV/
+env.bak/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Distribution / packaging
+.Python
+develop-eggs/
+lib/
+lib64/
+pip-wheel-metadata/
+share/python-wheels/
+
+# Unit test / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+*.py,cover
+nosetests.xml
+pytest-cache/
+
+# Logs
+*.log
+debug_output.log
+logs/
+
+# Database
+*.db
+*.sqlite3
+*.sqlite
+
+# Alembic
+alembic/versions/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Generated / auto-build
+api_schema.json
+generate_schema.py
+
+# Caches
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.ruff_cache/
+.pytype/
